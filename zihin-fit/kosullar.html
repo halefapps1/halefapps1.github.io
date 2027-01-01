@@ -17,6 +17,11 @@ th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px sol
 th{color:var(--soluk);font-weight:600}
 .kart{background:var(--kart);border-radius:16px;padding:16px 18px;margin:12px 0}
 footer{margin-top:40px;color:var(--soluk);font-size:14px}
+.tablo{overflow-x:auto;margin:12px 0;border-radius:12px}
+.tablo table{margin:0}
+th,td{overflow-wrap:break-word}
+td a{overflow-wrap:anywhere}
+@media (max-width:520px){th,td{padding:8px 9px;font-size:14px}}
 </style></head>
 <body><main>
 <header class="ust"><a href="../">Halef Games</a><span>›</span><span>Zihin Fit</span></header>
@@ -27,11 +32,11 @@ footer{margin-top:40px;color:var(--soluk);font-size:14px}
 <ul>
 <li>Uygulama 13 yaş ve üzeri içindir. 18 yaşından küçükseniz satın alma yapmadan önce ebeveyninizin ya da velinizin onayını alın.</li>
 <li>Uygulamanın bir bölümü ücretsizdir. Bütün oyunlar ve bazı özellikler Premium ile açılır.</li>
-<li>Uygulamayı kullanmak için hesap açmanız gerekmez.</li>
+<li>Uygulamayı kullanmak için hesap açmanız gerekmez. İsterseniz Apple veya Google hesabınızla giriş yapıp ilerlemenizi bulutta yedekleyebilirsiniz; hesabınızı Ayarlar &gt; Hesabım &gt; Hesabımı sil ile istediğiniz zaman silebilirsiniz.</li>
 </ul>
 <h2>Premium ve satın alma</h2>
 <p>Premium bütün oyunları açar, oyun arası reklamları kaldırır ve GOAT modunu sınırsız yapar. Güncel paketler ve fiyatlar uygulamadaki satın alma ekranında gösterilir ve geçerli olan, mağazanın ödeme ekranındaki fiyattır. Türkiye’de fiyatlar şöyledir:</p>
-<table>
+<div class="tablo"><table>
 <thead>
 <tr>
 <th>Paket</th>
@@ -60,7 +65,7 @@ footer{margin-top:40px;color:var(--soluk);font-size:14px}
 <td>Tek seferlik ödeme, yenilenmez</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <ul>
 <li>Ödemeler App Store’da Apple Kimliğinizden, Google Play’de Google hesabınızdan alınır. Kart ve ödeme bilgileriniz bize ulaşmaz.</li>
 <li>Abonelikler, dönem bitmeden en az 24 saat önce iptal edilmezse aynı süre ve fiyatla kendiliğinden yenilenir. Yenileme ücreti mağazanın kurallarına göre alınır (App Store’da dönem bitmeden önceki 24 saat içinde).</li>
@@ -75,7 +80,7 @@ footer{margin-top:40px;color:var(--soluk);font-size:14px}
 <p>Ücretsiz sürümde reklam gösterilebilir; Premium’da oyun arası reklam yoktur.</p>
 <ul>
 <li>Oyun arası reklam günde en çok 3 kez, yalnızca oyundan çıkarken ya da sıradaki oyuna geçerken çıkar. Oyunun ortasında ve uygulamayı ilk kullandığınız gün gösterilmez.</li>
-<li>Ödüllü reklamları yalnızca siz isterseniz izlersiniz: kilitli bir oyunu 30 dakika açmak ya da 1 GOAT denemesi kazanmak için. Ödül, reklam sonuna kadar izlenince verilir.</li>
+<li>Ödüllü reklamları yalnızca siz isterseniz izlersiniz: kilitli bir oyunu 30 dakika açmak ya da 1 GOAT denemesi kazanmak için. Ödül, reklam sonuna kadar izlenince verilir. O an gösterilecek reklam yoksa (örneğin internet bağlantısı yoksa) ödül verilmez; daha sonra yeniden deneyebilirsiniz.</li>
 <li>GOAT modunda her oyunun ilk denemesi ücretsizdir; sonraki her deneme 1 ödüllü reklam ya da Premium ister. Başlayan bir deneme yarıda bırakılırsa ya da baştan başlatılırsa kullanılmış sayılır.</li>
 <li>Reklamların içeriğinden reklamı veren sorumludur.</li>
 </ul>
@@ -91,7 +96,7 @@ footer{margin-top:40px;color:var(--soluk);font-size:14px}
 <ul>
 <li>Uygulamanın zekâyı artırdığı, hafızayı geliştirdiği ya da bir hastalığı önlediği iddia edilmez. Puanlar ve 7 alanlı gelişim analizi yalnızca uygulamadaki oyunlarda nasıl oynadığınızı gösterir.</li>
 <li>Uygulama “olduğu gibi” sunulur; kesintisiz ya da hatasız çalışacağı garanti edilmez.</li>
-<li>İlerlemeniz cihazınızda saklanır. Cihaz kaybolursa ya da uygulama silinirse ilerleme kaybolabilir.</li>
+<li>Giriş yapmadıysanız ilerlemeniz yalnızca cihazınızda saklanır; cihaz kaybolursa ya da uygulama silinirse ilerleme kaybolabilir. Giriş yaptıysanız ilerlemeniz her oyundan sonra yedeklenir, ancak yedeğin her zaman güncel ya da eksiksiz olacağı garanti edilmez.</li>
 <li>Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan dolaylı zararlardan sorumluluk kabul edilmez. Bu madde, yürürlükteki tüketici mevzuatından doğan haklarınızı sınırlamaz.</li>
 </ul>
 <h2>Değişiklikler, uygulanacak hukuk ve iletişim</h2>
@@ -102,7 +107,7 @@ footer{margin-top:40px;color:var(--soluk);font-size:14px}
 <li>Bir sorun yaşarsanız uygulamadaki Ayarlar &gt; Sorun bildir bölümünden ya da e-postayla bize yazabilirsiniz.</li>
 <li><strong>Geliştirici:</strong> Halef Games (Zana Halef)</li>
 <li><strong>E-posta:</strong> halefapps1@gmail.com</li>
-<li><strong>Yürürlük tarihi:</strong> 31 Aralık 2026</li>
+<li><strong>Yürürlük tarihi:</strong> 1 Ocak 2027</li>
 </ul>
 <footer>© 2026 Halef Games · <a href="mailto:halefapps1@gmail.com">halefapps1@gmail.com</a></footer>
 </main></body></html>
